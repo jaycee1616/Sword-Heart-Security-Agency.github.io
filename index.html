@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Swordheart Security Agency</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="swordheart.png" alt="swordheart.png">
+        <h1>Swordheart Security</h1>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#mission-vision">Mission</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <img src="swordheart.png" alt="Swordheart Security">
+
+        <h2>Elite Security. Absolute Protection.</h2>
+
+        <p>
+            Professional security services for individuals, businesses, and events.
+            We ensure safety, control, and peace of mind 24/7.
+        </p>
+
+        <a href="#contact" class="button">Request Security</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Us</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Who We Are</h3>
+            <p>A trusted private security agency providing professional protection services.</p>
+        </div>
+
+        <div class="card">
+            <h3>Experience</h3>
+            <p>Years of field experience in security, surveillance, and emergency response.</p>
+        </div>
+
+        <div class="card">
+            <h3>Professional Team</h3>
+            <p>Highly trained personnel prepared for all types of security situations.</p>
+        </div>
+    </div>
+</section>
+
+<!-- MISSION / VISION / VALUES -->
+<section id="mission-vision">
+    <h2>Our Foundation</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Our Mission</h3>
+            <p>
+                To deliver reliable, professional security services that protect lives,
+                property, and businesses with discipline and integrity.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Our Vision</h3>
+            <p>
+                To become a leading global security agency known for trust, excellence,
+                and advanced protection solutions.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Core Values</h3>
+            <p>
+                • Integrity<br>
+                • Discipline<br>
+                • Respect<br>
+                • Reliability<br>
+                • Professionalism
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Corporate Security</h3>
+            <p>Protection for offices, buildings, and business facilities.</p>
+        </div>
+
+        <div class="card">
+            <h3>Event Security</h3>
+            <p>Safety management for concerts, weddings, and public events.</p>
+        </div>
+
+        <div class="card">
+            <h3>Bodyguards</h3>
+            <p>Personal VIP protection for high-risk individuals.</p>
+        </div>
+
+        <div class="card">
+            <h3>Emergency Response</h3>
+            <p>Fast reaction security units available 24/7.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Phone</h3>
+            <p>+31 6 1234 5678</p>
+        </div>
+
+        <div class="card">
+            <h3>Email</h3>
+            <p>contact@swordheartsecurity.com</p>
+        </div>
+
+        <div class="card">
+            <h3>Location</h3>
+            <p>Netherlands</p>
+        </div>
+
+        <div class="card">
+            <h3>Availability</h3>
+            <p>24/7 Emergency Support</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Swordheart Security Agency</p>
+</footer>
+
+<!-- SCROLL REVEAL SCRIPT -->
+<script>
+const cards = document.querySelectorAll(".card");
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+}, {
+    threshold: 0.2
+});
+
+cards.forEach(card => observer.observe(card));
+</script>
+
+</body>
+</html>
